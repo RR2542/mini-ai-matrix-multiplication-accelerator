@@ -234,6 +234,25 @@ The physical FPGA results matched the expected mathematical and simulation resul
 
 A hardware demonstration video is included in the documentation folder.
 
+### Hardware Demonstration Videos
+
+The following videos demonstrate the physical operation
+of the FPGA-based matrix multiplication accelerator,
+including real-time result selection using DIP switches
+and hexadecimal output on the seven-segment display.
+
+| Demonstration | Hex Output | Decimal Result | Video |
+|---|---|---|---|
+| C00 Result | 13 | 19 | [Watch Video](documentation/14_FPGA_Hardware_Demonstration/C00_Demo.mp4) |
+| C01 Selection | 13 → 16 | 22 | [Watch Video](documentation/14_FPGA_Hardware_Demonstration/C01_Demo.mp4) |
+| C10 Selection | 13 → 2B | 43 | [Watch Video](documentation/14_FPGA_Hardware_Demonstration/C10_Demo.mp4) |
+| C11 Selection | 13 → 32 | 50 | [Watch Video](documentation/14_FPGA_Hardware_Demonstration/C11_Demo.mp4) |
+| Return to C00 | 32 → 13 | 19 | [Watch Video](documentation/14_FPGA_Hardware_Demonstration/Return_to_C00_Demo.mp4) |
+
+All four matrix multiplication results were successfully
+verified on physical FPGA hardware and matched the
+expected simulation results.
+
 ## 11. DIP Switch Interface
 
 ### Matrix Input Mode
