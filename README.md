@@ -241,6 +241,25 @@ of the FPGA-based matrix multiplication accelerator,
 including real-time result selection using DIP switches
 and hexadecimal output on the seven-segment display.
 
+### C00 Result — 0x13 (19)
+https://github.com/user-attachments/assets/20f792b5-3cfd-4755-ab93-5c8c8c9799ea
+
+### C01 Selection — 0x16 (22)
+
+https://github.com/user-attachments/assets/2af92b4c-f219-4bfa-b985-e0711cfd942e
+
+### C10 Selection — 0x2B (43)
+
+https://github.com/user-attachments/assets/e05a561e-49ce-47e9-b00e-1766b4b62e93
+
+### C11 Selection — 0x32 (50)
+
+https://github.com/user-attachments/assets/02b78a94-c270-483c-9e76-a2ec70bc652d
+
+### Return to C00 — 0x32 → 0x13
+
+https://github.com/user-attachments/assets/c45b3fa6-a3f3-4a1e-a4f4-e26d13b073d6
+
 | Demonstration | Hex Output | Decimal Result | Video |
 |---|---|---|---|
 | C00 Result | 13 | 19 | [Watch Video](documentation/14_FPGA_Hardware_Demonstration/C00_Demo.mp4) |
