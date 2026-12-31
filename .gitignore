@@ -1,0 +1,25 @@
+# macOS system files
+.DS_Store
+
+# Generated FPGA build files
+build/
+
+# Generated simulation files
+*.vvp
+*.vcd
+*.fst
+
+# Temporary files
+*.tmp
+*.log
+
+# Editor settings
+.vscode/
+
+# Original large video files
+*.MOV
+*.mov
+
+# Original HEIC photographs
+*.HEIC
+*.heic

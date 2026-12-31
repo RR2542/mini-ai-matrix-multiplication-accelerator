@@ -1,0 +1,31 @@
+# Project 01: Mini AI Matrix Multiplication Accelerator
+# iCEBreaker FPGA Pin Assignments
+# Author: Ryan Roque
+
+# 12 MHz onboard clock
+set_io clk 35
+
+# Onboard red LED
+set_io led 11
+
+# PMOD1A - DIP Switch Inputs
+set_io sw[0] 4
+set_io sw[1] 2
+set_io sw[2] 47
+set_io sw[3] 45
+set_io sw[4] 3
+set_io sw[5] 48
+set_io sw[6] 46
+set_io sw[7] 44
+
+# PMOD1B - Seven Segment Display
+set_io seg[0] 43
+set_io seg[1] 38
+set_io seg[2] 34
+set_io seg[3] 31
+set_io seg[4] 42
+set_io seg[5] 36
+set_io seg[6] 32
+
+# Display digit selection
+set_io digit 28
